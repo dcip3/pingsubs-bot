@@ -17,8 +17,8 @@ Payments happen outside the bot; PingSubs records them.
 Requires Git, Docker with Compose, and a Telegram bot token from **@BotFather**.
 
 ```bash
-git clone https://github.com/dcip3/DCIP3.PingSubs.git
-cd DCIP3.PingSubs
+git clone https://github.com/dcip3/pingsubs-bot.git
+cd pingsubs-bot
 cp .env.example .env
 ```
 
